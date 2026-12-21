@@ -1,0 +1,741 @@
+{
+  "culturePulse": [],
+  "aroundYouSpots": [
+    {
+      "id": "ay-katraj-sinhagad",
+      "name": "Katraj to Sinhagad (K2S) Ridge Traverse",
+      "category": "Trekking",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.422,
+      "lon": 73.841,
+      "roadFactor": 1.38,
+      "summary": "Classic 14 km Sahyadri ridge trek bridging 15 misty hills from Old Katraj Tunnel to Sinhagad Fort.",
+      "bestTime": "05:30 AM – 01:00 PM (Oct–Feb / Monsoon fog)",
+      "costHint": "Free trail · Carry 2L water",
+      "tags": [
+        "Trekking",
+        "Running & Fitness",
+        "Travel"
+      ],
+      "source": "OpenStreetMap Trails & Pune Mountaineering Logs"
+    },
+    {
+      "id": "ay-sinhagad-fort",
+      "name": "Sinhagad Fort Atkarwadi Climb & Pithla Bhakri",
+      "category": "Trekking",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.3662,
+      "lon": 73.7559,
+      "roadFactor": 1.52,
+      "summary": "2.8 km steep stone ascent up historic 1670 Maratha ramparts rewarding walkers with Sahyadri valley breezes.",
+      "bestTime": "06:00 AM sunrise or golden hour",
+      "costHint": "₹20–₹50 entry · ₹200 pithla-bhakri",
+      "tags": [
+        "Trekking",
+        "Travel",
+        "Food & Cafes",
+        "Geopolitics"
+      ],
+      "source": "Maharashtra Archaeology & OpenStreetMap"
+    },
+    {
+      "id": "ay-lavasa-ride",
+      "name": "Panshet & Lavasa Lakefront Winding Ride",
+      "category": "Bike Rides",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.4055,
+      "lon": 73.5061,
+      "roadFactor": 1.62,
+      "summary": "Sweeping alpine-style lakeside hairpins ideal for morning motorcycle rides, cycling climbs, and dam viewpoints.",
+      "bestTime": "06:00 AM – 10:30 AM",
+      "costHint": "₹300 fuel",
+      "tags": [
+        "Travel",
+        "Bike Rides",
+        "Running & Fitness"
+      ],
+      "source": "OpenStreetMap Road Network"
+    },
+    {
+      "id": "ay-pawna-camp",
+      "name": "Pawna Lakefront Tent Camping & Acoustic Bonfire",
+      "category": "Camping",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.6708,
+      "lon": 73.4945,
+      "roadFactor": 1.46,
+      "summary": "Lakeside stargazing tents overlooking Tikona and Lohagad forts with barbecue dinner and calm morning kayaking.",
+      "bestTime": "Saturday 04:00 PM check-in – Sunday 10:00 AM",
+      "costHint": "₹1,100 – ₹1,800 per person incl. meals",
+      "tags": [
+        "Camping",
+        "Travel",
+        "Music & Concerts"
+      ],
+      "source": "Sahyadri Lakeside Camp Listings"
+    },
+    {
+      "id": "ay-kp-roastery",
+      "name": "Koregaon Park Tree-Canopy Cafes & Book Corners",
+      "category": "Cafes & Restaurants",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.5365,
+      "lon": 73.8935,
+      "roadFactor": 1.28,
+      "summary": "Banyan-shaded lanes packed with specialty pour-over bars, sourdough bakeries, and quiet weekend reading patios.",
+      "bestTime": "08:30 AM – 11:30 AM or Evening",
+      "costHint": "₹400 – ₹900",
+      "tags": [
+        "Food & Cafes",
+        "Community"
+      ],
+      "source": "OpenStreetMap Cafes & Local Picks"
+    },
+    {
+      "id": "ay-kataldhar-trek",
+      "name": "Rajmachi & Kataldhar Gorge Trek",
+      "category": "Trekking",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.8286,
+      "lon": 73.3958,
+      "roadFactor": 1.48,
+      "summary": "Dramatic Ulhas valley canyon and twin hill forts surrounded by lush monsoon waterfalls and firefly groves in May–June.",
+      "bestTime": "Jun–Nov & Cool Winter mornings",
+      "costHint": "₹600 guided or DIY village stay",
+      "tags": [
+        "Trekking",
+        "Travel",
+        "Camping"
+      ],
+      "source": "OpenStreetMap Trails"
+    },
+    {
+      "id": "ay-kolad-rafting",
+      "name": "Kolad Kundalika River White-Water Rafting",
+      "category": "Weekend Getaways",
+      "city": "Pune",
+      "country": "India",
+      "lat": 18.435,
+      "lon": 73.249,
+      "roadFactor": 1.56,
+      "summary": "Dam-controlled Grade II–III rapids spanning 12 km of emerald Konkan forest rapids.",
+      "bestTime": "Morning 08:30 AM dam release slot",
+      "costHint": "₹1,450 rafting pass",
+      "tags": [
+        "Travel",
+        "Adventure",
+        "Running & Fitness"
+      ],
+      "source": "Konkan River Operators"
+    },
+    {
+      "id": "ay-nandi-hills",
+      "name": "Nandi Hills Sunrise Climb & Cloud Overlook",
+      "category": "Bike Rides",
+      "city": "Bengaluru",
+      "country": "India",
+      "lat": 13.3702,
+      "lon": 77.6835,
+      "roadFactor": 1.34,
+      "summary": "Bengaluru's iconic 40-hairpin sunrise ride & cyclist ascent rising above a sea of morning mist.",
+      "bestTime": "05:30 AM – 09:00 AM",
+      "costHint": "₹350 fuel / ₹20 gate",
+      "tags": [
+        "Bike Rides",
+        "Trekking",
+        "Running & Fitness",
+        "Travel"
+      ],
+      "source": "OpenStreetMap POIs"
+    },
+    {
+      "id": "ay-karjat-waterfalls",
+      "name": "Kothaligad (Peth) Pinnacle Trek & Bhivpuri Falls",
+      "category": "Trekking",
+      "city": "Mumbai",
+      "country": "India",
+      "lat": 18.972,
+      "lon": 73.503,
+      "roadFactor": 1.44,
+      "summary": "Carved rock-cut staircase inside a volcanic funnel summit easily reached via Karjat suburban rail.",
+      "bestTime": "06:30 AM – 01:00 PM",
+      "costHint": "₹150 train + auto",
+      "tags": [
+        "Trekking",
+        "Travel",
+        "Public Transport"
+      ],
+      "source": "OpenStreetMap & Central Railway Access"
+    }
+  ],
+  "weekendDestinations": [
+    {
+      "id": "wk-lonavala",
+      "name": "Lonavala & Lohagad–Visapur Forts",
+      "hubCities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "country": "India",
+      "lat": 18.7557,
+      "lon": 73.4091,
+      "roadFactor": 1.42,
+      "trekDifficulty": "Easy to Moderate",
+      "elevationM": 1033,
+      "bestSeason": "Jun – Feb (Monsoon waterfalls & cool winter mist)",
+      "roadRoute": "Mumbai–Pune Expressway / Old NH-48 via Somatane & Malavli (avoid weekend 10 AM expressway toll jam)",
+      "fuelTollBikeInr": 420,
+      "fuelTollCarInr": 1350,
+      "publicTransitInr": 180,
+      "stayCostPerNightInr": 1800,
+      "budgetTierInr": "₹1,200 – ₹5,500",
+      "interests": [
+        "Trekking",
+        "Nature",
+        "Food",
+        "Adventure",
+        "History",
+        "Camping"
+      ],
+      "nearbyAttractions": [
+        "Lohagad Fort Vinchu Kata",
+        "Karla & Bhaja Buddhist Caves (2nd BCE)",
+        "Tiger's Leap Gorge",
+        "Pawna Reservoir"
+      ],
+      "campingStay": "Pawna & Malavli lakeside dome/tent camps; heritage homestays near Bhaja.",
+      "cafesFood": [
+        "Café 24 Courtyard",
+        "Cooper's Fudge & Chikki",
+        "Mapro Garden Pav Bhaji"
+      ],
+      "safetyWarning": "Dense fog reduces visibility under 25m on Old Ghat during Jul–Sep; park away from landslide-prone cliff edges.",
+      "bookingUrl": "https://www.maharashtratourism.gov.in/",
+      "summary": "65–70 km by road from Pune via expressway/old highway: cliffside Bhaja rock-cut caves, easy stone-step treks up Lohagad Fort, and waterfall canyons.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "06:30 AM",
+          "activity": "Hit NH-48 early toward Malavli with pit-stop chai & Bun Maska before ghat traffic."
+        },
+        {
+          "day": "Saturday",
+          "slot": "09:30 AM",
+          "activity": "Trek stone steps of Lohagad Fort out to Vinchu Kata ridge & explore 2nd-century BCE Bhaja Caves."
+        },
+        {
+          "day": "Saturday",
+          "slot": "04:00 PM",
+          "activity": "Golden-hour coffee & chikki tasting, then check in to lakeside Pawna camp."
+        },
+        {
+          "day": "Sunday",
+          "slot": "06:45 AM",
+          "activity": "Sunrise fog walk at Tiger's Leap / Lion's Point overlook above Pavana gorge."
+        },
+        {
+          "day": "Sunday",
+          "slot": "01:00 PM",
+          "activity": "Hearty lunch + scenic old-highway cruise back home by 05:00 PM."
+        }
+      ]
+    },
+    {
+      "id": "wk-bhandardara",
+      "name": "Bhandardara, Arthur Lake & Sandhan Valley",
+      "hubCities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "country": "India",
+      "lat": 19.555,
+      "lon": 73.765,
+      "roadFactor": 1.54,
+      "trekDifficulty": "Moderate to Challenging (Sandhan Gorge / Kalsubai)",
+      "elevationM": 1646,
+      "bestSeason": "May (Fireflies) & Aug – Feb",
+      "roadRoute": "Pune → Chakan → Narayangaon → Alephata → Akole → Rajur → Bhandardara (~165–175 km road)",
+      "fuelTollBikeInr": 880,
+      "fuelTollCarInr": 2650,
+      "publicTransitInr": 650,
+      "stayCostPerNightInr": 2200,
+      "budgetTierInr": "₹2,400 – ₹7,500",
+      "interests": [
+        "Camping",
+        "Nature",
+        "Trekking",
+        "Adventure"
+      ],
+      "nearbyAttractions": [
+        "Sandhan Valley ('Valley of Shadows')",
+        "Mount Kalsubai Peak (1,646m)",
+        "Randha Falls",
+        "Wilson Dam (1910)"
+      ],
+      "campingStay": "Arthur Lake shoreline camps in Shendi & Samrad homestays.",
+      "cafesFood": [
+        "Local tribal Samrad ghar-ka-khana (Pithla, Nachni Bhakri)",
+        "Highway misal stalls near Narayangaon"
+      ],
+      "safetyWarning": "Carry a headlamp; Sandhan Valley rappelling requires certified local guides and is closed during peak monsoon flash-floods.",
+      "bookingUrl": "https://www.maharashtratourism.gov.in/",
+      "summary": "Approx. 165–180 km by road from Pune: pristine glacial-blue Arthur Lake, night camping under dark Bortle-class skies, and the dramatic 300-ft deep Sandhan gorge.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "06:00 AM",
+          "activity": "Roll out via NH-60 past Narayangaon vineyards with traditional Puneri Misal breakfast."
+        },
+        {
+          "day": "Saturday",
+          "slot": "11:30 AM",
+          "activity": "Visit Umbrella Falls & 1910 Wilson Dam; check into Arthur Lake tent camp."
+        },
+        {
+          "day": "Saturday",
+          "slot": "07:30 PM",
+          "activity": "Stargazing bonfire & guided lakefront walk along calm backwaters."
+        },
+        {
+          "day": "Sunday",
+          "slot": "05:30 AM",
+          "activity": "Guided Sandhan Valley canyon hike (or sunrise sprint up Kalsubai Peak)."
+        },
+        {
+          "day": "Sunday",
+          "slot": "02:30 PM",
+          "activity": "Homestyle bhakri lunch in Samrad village before cruising back to Pune."
+        }
+      ]
+    },
+    {
+      "id": "wk-mahabaleshwar",
+      "name": "Mahabaleshwar, Panchgani Table Land & Pratapgad",
+      "hubCities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "country": "India",
+      "lat": 17.9237,
+      "lon": 73.6586,
+      "roadFactor": 1.48,
+      "trekDifficulty": "Easy Walks + Pratapgad Stone Climb",
+      "elevationM": 1353,
+      "bestSeason": "Oct – May (Strawberry season Dec–Mar)",
+      "roadRoute": "Pune → Khambatki Ghat → Wai → Panchgani Pasarni Ghat → Mahabaleshwar (~122 km road)",
+      "fuelTollBikeInr": 620,
+      "fuelTollCarInr": 1850,
+      "publicTransitInr": 520,
+      "stayCostPerNightInr": 2600,
+      "budgetTierInr": "₹2,500 – ₹9,000",
+      "interests": [
+        "Nature",
+        "Food",
+        "History",
+        "Adventure"
+      ],
+      "nearbyAttractions": [
+        "Pratapgad Fort (1659 Battle site)",
+        "Arthur's Seat Cliff",
+        "Panchgani Volcanic Table Land",
+        "Venna Lake"
+      ],
+      "campingStay": "Cliffside cottages in Tapola ('Mini Kashmir') & Panchgani heritage bungalows.",
+      "cafesFood": [
+        "Mapro Garden Strawberry Cream",
+        "Bagicha Corner Fresh Berries",
+        "Wai authentic Misal"
+      ],
+      "safetyWarning": "Steep Pasarni & Ambenali hairpin bends demand engine braking on descent; fog lights advised after dusk.",
+      "bookingUrl": "https://www.maharashtratourism.gov.in/",
+      "summary": "Approx. 120–130 km by road from Pune: sweeping ghat curves, volcanic plateau meadows, Pratapgad hill fort, and fresh strawberry farm cafes.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "06:15 AM",
+          "activity": "Ride through Khambatki Ghat & stop in historic riverside Wai for morning coffee."
+        },
+        {
+          "day": "Saturday",
+          "slot": "10:30 AM",
+          "activity": "Explore Panchgani Table Land plateau & strawberry farms in Mapro Valley."
+        },
+        {
+          "day": "Saturday",
+          "slot": "04:45 PM",
+          "activity": "Watch Konkan valley sunset from Arthur's Seat & Kate's Point cliffs."
+        },
+        {
+          "day": "Sunday",
+          "slot": "07:00 AM",
+          "activity": "Climb Chhatrapati Shivaji Maharaj's Pratapgad Fort overlooking Jawli forests."
+        },
+        {
+          "day": "Sunday",
+          "slot": "02:00 PM",
+          "activity": "Strawberry cream & corn patties before descending Pasarni Ghat home."
+        }
+      ]
+    },
+    {
+      "id": "wk-malshej",
+      "name": "Malshej Ghat, Harishchandragad & Flamingo Reservoir",
+      "hubCities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "country": "India",
+      "lat": 19.3406,
+      "lon": 73.7764,
+      "roadFactor": 1.5,
+      "trekDifficulty": "Moderate to Challenging (Konkan Kada cliff)",
+      "elevationM": 1424,
+      "bestSeason": "Jul – Feb",
+      "roadRoute": "Pune → Alephata → Otur → Malshej Ghat (~125 km road)",
+      "fuelTollBikeInr": 650,
+      "fuelTollCarInr": 1900,
+      "publicTransitInr": 420,
+      "stayCostPerNightInr": 1600,
+      "budgetTierInr": "₹1,500 – ₹6,000",
+      "interests": [
+        "Trekking",
+        "Nature",
+        "Adventure",
+        "Camping"
+      ],
+      "nearbyAttractions": [
+        "Konkan Kada Semicircular Cliff",
+        "Pimpalgaon Joga Reservoir",
+        "Shivneri Fort (Junnar en route)"
+      ],
+      "campingStay": "Khiriswara base homestays or guided ridge tents at Harishchandragad.",
+      "cafesFood": [
+        "Kanda Bhaji & masala chai roadside stalls at Malshej Tunnel overlook"
+      ],
+      "safetyWarning": "Roadside rockfalls possible during heavy July–August cloudbursts; avoid night trekking without GPS + guide.",
+      "bookingUrl": "https://www.maharashtratourism.gov.in/",
+      "summary": "Cloud-drenched mountain pass famous for cliff-skimming waterfalls, historic Shivneri detour, and Harishchandragad's dramatic 1,800-ft Konkan Kada drop.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "06:00 AM",
+          "activity": "Cruise through Junnar farms (optional Shivneri Fort sunrise stop)."
+        },
+        {
+          "day": "Saturday",
+          "slot": "11:00 AM",
+          "activity": "Ascend Harishchandragad via Khireshwar trail toward Kedareshwar Cave."
+        },
+        {
+          "day": "Saturday",
+          "slot": "05:30 PM",
+          "activity": "Witness dramatic valley sunset from semicircular Konkan Kada overhang."
+        },
+        {
+          "day": "Sunday",
+          "slot": "08:00 AM",
+          "activity": "Spot winter wetland birds at Pimpalgaon Joga dam before returning."
+        }
+      ]
+    },
+    {
+      "id": "wk-alibaug",
+      "name": "Alibaug, Kolaba Sea Fort & Kashid Coastal Ride",
+      "hubCities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "country": "India",
+      "lat": 18.6414,
+      "lon": 72.8722,
+      "roadFactor": 1.44,
+      "trekDifficulty": "Easy coastal walks + Korlai cliff fort",
+      "elevationM": 65,
+      "bestSeason": "Oct – Mar",
+      "roadRoute": "Pune → Khopoli → Pali → Roha / Pen → Alibaug (~145 km road)",
+      "fuelTollBikeInr": 740,
+      "fuelTollCarInr": 2150,
+      "publicTransitInr": 680,
+      "stayCostPerNightInr": 2800,
+      "budgetTierInr": "₹2,500 – ₹9,500",
+      "interests": [
+        "Nature",
+        "Food",
+        "History",
+        "Adventure"
+      ],
+      "nearbyAttractions": [
+        "Kolaba Sea Fort (walk at low tide)",
+        "Korlai Lighthouse & Fort",
+        "Kashid Palm Beach",
+        "Kankeshwar Forest Temple"
+      ],
+      "campingStay": "Boutique coastal villas near Kihim or Revdanda beach camps.",
+      "cafesFood": [
+        "Boardwalk by Flamboyante",
+        "Sanman Authentic Konkan Thali",
+        "Kiki's Cafe"
+      ],
+      "safetyWarning": "Verify low-tide timings before walking across sandbars to Kolaba Sea Fort.",
+      "bookingUrl": "https://www.maharashtratourism.gov.in/",
+      "summary": "Palm-lined Konkan coastline combining a 17th-century sea fort accessible at low tide, Konkan seafood, and coastal highway bends.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "06:30 AM",
+          "activity": "Descend Sahyadri ghats through Khopoli & lush Konkan paddy fields."
+        },
+        {
+          "day": "Saturday",
+          "slot": "11:00 AM",
+          "activity": "Walk to Kolaba Sea Fort during low tide; afternoon authentic Konkan thali."
+        },
+        {
+          "day": "Saturday",
+          "slot": "05:00 PM",
+          "activity": "Ride coastal route to Korlai Lighthouse for Arabian Sea sunset."
+        },
+        {
+          "day": "Sunday",
+          "slot": "07:30 AM",
+          "activity": "Morning kayak at Kihim Beach + iced coffee before highway return."
+        }
+      ]
+    },
+    {
+      "id": "wk-coorg",
+      "name": "Coorg (Kodagu) Coffee Estates & Tadiandamol Peak",
+      "hubCities": [
+        "Bengaluru"
+      ],
+      "country": "India",
+      "lat": 12.3375,
+      "lon": 75.8069,
+      "roadFactor": 1.38,
+      "trekDifficulty": "Moderate (Tadiandamol 1,748m)",
+      "elevationM": 1748,
+      "bestSeason": "Sep – Mar",
+      "roadRoute": "Bengaluru → Mysuru Expressway → Hunsur → Kushalnagar → Madikeri (~265 km road)",
+      "fuelTollBikeInr": 1200,
+      "fuelTollCarInr": 3400,
+      "publicTransitInr": 1100,
+      "stayCostPerNightInr": 2500,
+      "budgetTierInr": "₹3,500 – ₹9,500",
+      "interests": [
+        "Trekking",
+        "Nature",
+        "Food",
+        "Camping"
+      ],
+      "nearbyAttractions": [
+        "Tadiandamol Peak",
+        "Abbey Falls",
+        "Namdroling Monastery",
+        "Madikeri Raja's Seat"
+      ],
+      "campingStay": "Working arabica coffee estate homestays near Kakkabe.",
+      "cafesFood": [
+        "Ainmane Specialty Coffee Bar",
+        "Coorg Cuisine Pandi Curry / Akki Rotti"
+      ],
+      "safetyWarning": "Forest checkpost closes Tadiandamol entry after 02:00 PM; watch for elephants on dawn highways.",
+      "bookingUrl": "https://karnatakatourism.org/",
+      "summary": "Misty Western Ghats coffee country 4.5 hours from Bengaluru with cardamom trails andKodagu's highest summit.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "06:00 AM",
+          "activity": "Blast down Mysuru Expressway with Maddur Vada breakfast stop."
+        },
+        {
+          "day": "Saturday",
+          "slot": "12:00 PM",
+          "activity": "Visit Namdroling Golden Temple & settle into a coffee-estate homestay."
+        },
+        {
+          "day": "Sunday",
+          "slot": "06:30 AM",
+          "activity": "Summit misty Tadiandamol Peak grasslands before estate brunch & drive home."
+        }
+      ]
+    },
+    {
+      "id": "wk-hakone",
+      "name": "Hakone, Lake Ashi & Mt. Fuji Geothermal Loop",
+      "hubCities": [
+        "Tokyo"
+      ],
+      "country": "Japan",
+      "lat": 35.2324,
+      "lon": 139.1069,
+      "roadFactor": 1.32,
+      "trekDifficulty": "Easy to Moderate (Mt. Kintoki ridge)",
+      "elevationM": 1212,
+      "bestSeason": "Oct – May (Clear Mt. Fuji views)",
+      "roadRoute": "Shinjuku Romancecar / Odakyu or Tomei Expressway (~95 km road/rail)",
+      "fuelTollBikeInr": 2800,
+      "fuelTollCarInr": 4600,
+      "publicTransitInr": 2400,
+      "stayCostPerNightInr": 8500,
+      "budgetTierInr": "¥8,000 – ¥25,000",
+      "interests": [
+        "Nature",
+        "Food",
+        "History",
+        "Trekking"
+      ],
+      "nearbyAttractions": [
+        "Owakudani Volcanic Valley",
+        "Hakone Shrine Torii",
+        "Hakone Open-Air Museum",
+        "Mt. Kintoki"
+      ],
+      "campingStay": "Ryokan hot-spring inns in Gora or Sengokuhara.",
+      "cafesFood": [
+        "Naraya Cafe Ashiyu Footbath Espresso",
+        "Bakery & Table Lake Ashi"
+      ],
+      "safetyWarning": "Check volcanic gas advisories before walking Owakudani trailheads.",
+      "bookingUrl": "https://www.hakonenavi.jp/international/en/",
+      "summary": "90 minutes southwest of Tokyo: volcanic hot springs, cedar-lined Tokaido stone paths, and crystal views of Mount Fuji.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "08:00 AM",
+          "activity": "Catch Odakyu rail to Hakone-Yumoto & ride switchback mountain train up to Gora."
+        },
+        {
+          "day": "Saturday",
+          "slot": "02:00 PM",
+          "activity": "Ropeway across Owakudani sulfur vents & lakeside coffee soak at Miyanoshita."
+        },
+        {
+          "day": "Sunday",
+          "slot": "07:00 AM",
+          "activity": "Hike Mt. Kintoki summit for panoramic Mt. Fuji dawn before returning to Tokyo."
+        }
+      ]
+    },
+    {
+      "id": "wk-hudson",
+      "name": "Hudson Highlands, Breakneck Ridge & Cold Spring",
+      "hubCities": [
+        "New York"
+      ],
+      "country": "United States",
+      "lat": 41.4201,
+      "lon": -73.9546,
+      "roadFactor": 1.28,
+      "trekDifficulty": "Moderate Rock Scramble",
+      "elevationM": 384,
+      "bestSeason": "Apr – Nov (October foliage peak)",
+      "roadRoute": "Metro-North Hudson Line Grand Central or Taconic / Route 9D Parkway (~90 km road)",
+      "fuelTollBikeInr": 1400,
+      "fuelTollCarInr": 2900,
+      "publicTransitInr": 2600,
+      "stayCostPerNightInr": 9500,
+      "budgetTierInr": "$45 – $240",
+      "interests": [
+        "Trekking",
+        "Nature",
+        "Food",
+        "Adventure"
+      ],
+      "nearbyAttractions": [
+        "Breakneck Ridge Scramble",
+        "Storm King Art Center",
+        "Cold Spring Main St",
+        "Bannerman Castle Island"
+      ],
+      "campingStay": "Fahnestock State Park cabins or Cold Spring boutique inns.",
+      "cafesFood": [
+        "Rinconcito Cold Spring",
+        "Moo Moo's Creamery",
+        "Cold Spring Depot"
+      ],
+      "safetyWarning": "Bring 2L water and gripping trail shoes; Breakneck involves steep Class 2–3 exposed granite ledges.",
+      "bookingUrl": "https://parks.ny.gov/",
+      "summary": "Granite river-gorge hikes straight off a commuter train or scenic Hudson riverside parkway 90 minutes north of Manhattan.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "08:15 AM",
+          "activity": "Ride Hudson River rail or Parkway up to Cold Spring waterfront."
+        },
+        {
+          "day": "Saturday",
+          "slot": "10:00 AM",
+          "activity": "Scramble Breakneck Ridge granite overlooks down toward Cornish Estate ruins."
+        },
+        {
+          "day": "Sunday",
+          "slot": "11:00 AM",
+          "activity": "Bike outdoor sculptures at Storm King Art Center + riverside coffee before sunset return."
+        }
+      ]
+    },
+    {
+      "id": "wk-cotswolds",
+      "name": "Cotswolds Cotswold Way Ridge & Limestone Villages",
+      "hubCities": [
+        "London"
+      ],
+      "country": "United Kingdom",
+      "lat": 51.833,
+      "lon": -1.8433,
+      "roadFactor": 1.3,
+      "trekDifficulty": "Easy to Moderate Countryside Strolls",
+      "elevationM": 310,
+      "bestSeason": "Apr – Oct",
+      "roadRoute": "Great Western Railway Paddington → Moreton-in-Marsh / M40 West (~150 km road)",
+      "fuelTollBikeInr": 2200,
+      "fuelTollCarInr": 3800,
+      "publicTransitInr": 4200,
+      "stayCostPerNightInr": 9800,
+      "budgetTierInr": "£65 – £250",
+      "interests": [
+        "Nature",
+        "Food",
+        "History",
+        "Trekking"
+      ],
+      "nearbyAttractions": [
+        "Broadway Tower",
+        "Bibury Arlington Row",
+        "Bourton-on-the-Water",
+        "Cleeve Hill"
+      ],
+      "campingStay": "Countryside shepherd huts near Stow-on-the-Wold.",
+      "cafesFood": [
+        "Huffkins Bakery Burford",
+        "Jolly Nice Farmshop & Cafe"
+      ],
+      "safetyWarning": "Public footpaths cross working pastures — pack waterproof trail boots year-round.",
+      "bookingUrl": "https://www.cotswolds.com/",
+      "summary": "Honey-stone villages, rolling limestone escarpments, and pub-to-pub meadow footpaths 2 hours west of London.",
+      "itineraryTemplate": [
+        {
+          "day": "Saturday",
+          "slot": "08:30 AM",
+          "activity": "Depart London west into Oxfordshire rolling downs to Burford & Bibury."
+        },
+        {
+          "day": "Saturday",
+          "slot": "01:30 PM",
+          "activity": "Walk 8 km of the Cotswold Way escarpment up to Broadway Tower."
+        },
+        {
+          "day": "Sunday",
+          "slot": "10:00 AM",
+          "activity": "Farmshop sourdough brunch & village antiquing before afternoon return."
+        }
+      ]
+    }
+  ]
+}
